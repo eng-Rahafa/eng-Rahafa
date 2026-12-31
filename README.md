@@ -14,13 +14,28 @@ I design and build the parts people touch: screens, forms, and small tools that 
 
 <table>
 <tr>
-<td width="55%"><a href="https://github.com/eng-Rahafa/drawing-notebook"><img src="./assets/notebook.svg" width="100%" alt="A pen drawing in a notebook"></a></td>
-<td>
+<td width="50%" valign="top">
+<a href="https://github.com/eng-Rahafa/drawing-notebook"><img src="./assets/notebook.svg" width="100%" alt="A pen drawing in a notebook"></a>
+<br><br>
 <b><a href="https://github.com/eng-Rahafa/drawing-notebook">Drawing notebook</a></b>
+<br>
+Pick a pen and a paper, then draw. It works with a mouse, a finger or a stylus. <a href="https://claude.ai/artifact/GnttgK1iy3YAmbrfrTk7tR">Try it</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/eng-Rahafa/spot-the-hazard"><img src="./assets/hazards.svg" width="100%" alt="A magnifying glass finding hazards in a room"></a>
 <br><br>
-Pick a pen and a paper, then draw. It works with a mouse, a finger or a stylus.
+<b><a href="https://github.com/eng-Rahafa/spot-the-hazard">Spot the hazard</a></b>
+<br>
+A safety game. Four things in this meeting room could hurt someone. Find them all.
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+<a href="https://github.com/eng-Rahafa/prize-or-task"><img src="./assets/prize.svg" width="100%" alt="A number board and a gift box opening"></a>
 <br><br>
-<a href="https://claude.ai/artifact/GnttgK1iy3YAmbrfrTk7tR">Try it</a>
+<b><a href="https://github.com/eng-Rahafa/prize-or-task">Prize or task?</a></b>
+<br>
+A party game for a big screen. Your name comes up, you pick a number, and you get a gift or a task.
 </td>
 </tr>
 </table>
