@@ -35,7 +35,7 @@ A safety game. Four things in this meeting room could hurt someone. Find them al
 <br><br>
 <b><a href="https://github.com/eng-Rahafa/prize-or-task">Prize or task?</a></b>
 <br>
-A party game for a big screen. Your name comes up, you pick a number, and you get a gift or a task.
+A party game for a big screen. Your name comes up, you pick a number, and you get a gift or a task. <a href="https://eng-rahafa.github.io/prize-or-task/">Play it</a>
 </td>
 </tr>
 </table>
